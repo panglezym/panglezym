@@ -2,16 +2,23 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
-  <img src="assets/light.svg" width="100%" alt="panglezym — AI product builder. Show Receipts is a Claude Code skill. Ask My Data is a design prototype.">
+  <img src="assets/light.svg" width="100%" alt="panglezym’s terminal with a pixel computer, Show Receipts and Ask My Data.">
 </picture>
 
-<p><a href="https://github.com/panglezym/show-receipts/blob/main/README.en.md"><strong>Show Receipts</strong></a> &nbsp; Check a draft against the files in your repo before you publish. <a href="https://github.com/panglezym/show-receipts/tree/main/eval">See the trials (Chinese) ↗</a></p>
+I build AI products around questions people can check for themselves. When someone asks for “last month’s sales,” I want the tool to ask which number they mean and show how it got the answer.
 
-<p><a href="https://panglezym.github.io/AI-Powered-Data-Query-Platform/"><strong>Ask My Data</strong></a> &nbsp; Explore how an AI analyst could clarify a metric before answering. <em>Prototype in Chinese.</em></p>
+### Try a project
 
-<details>
-<summary>What I'm exploring next</summary>
-<p>Skill Arena for comparing agent skills, Agent Autopsy for debugging failed runs, Decision Room for tracking predictions, and Agent Office for reviewing handoffs.</p>
-</details>
+**[Show Receipts](https://panglezym.github.io/show-receipts/)** · Can you back up this README? Select **Missing** to find the CSV the draft promises, then open **Revised draft** to check the edit.
 
-<p><a href="https://panglezym.github.io/">Full portfolio (Chinese) ↗</a></p>
+**[Skill Arena](https://panglezym.github.io/skill-arena/)** · Did review instructions help? In a trial of the original Show Receipts skill on six READMEs, off-topic comments fell from 28 to 8. Switch to **Recall** to see the one additional known issue the reviews caught.
+
+**[Ask My Data](https://panglezym.github.io/ask-my-data/)** · Ask for last month’s sales on a sample of fictional orders. Choose order value, payments or net sales, then inspect the calculation. [Explore the original product design (Chinese)](https://panglezym.github.io/AI-Powered-Data-Query-Platform/).
+
+### More tools
+
+- [Agent Autopsy](https://panglezym.github.io/agent-autopsy/) · Trace a missed refund through the steps that used the wrong sales figure.
+- [Decision Room](https://panglezym.github.io/decision-room/) · Compare two forecasts for the same sales target, then score them against the outcome.
+- [Agent Office](https://panglezym.github.io/agent-office/) · Correct a source and replay the handoffs to see which outputs change.
+
+[Visit my portfolio (Chinese)](https://panglezym.github.io/) for industry prototypes and product design notes.
